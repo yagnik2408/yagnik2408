@@ -50,7 +50,7 @@ me.say_hi()
 ### 🎯 Quick Highlights
 
 - 🎓 **M.Sc Data Science Student** passionate about AI innovation
-- 💼 **ML Engineer Intern** - Building production-ready ML solutions
+- 💼 **ML Engineer** - Building production-ready ML solutions
 - 🤖 **Specializing in:** Agentic AI, Generative AI, LLMs
 - 🔬 **Research Interests:** Deep Learning, NLP, Computer Vision
 - 🌱 **Currently Exploring:** LangChain, LlamaIndex, AutoGen
